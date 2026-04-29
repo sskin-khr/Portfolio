@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakin Khair — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">SK<span class="dot">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="toggle-icon">☀</span>
+      </button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-tag reveal-text">✦ Astrophysics · Code · Design</p>
+        <h1 class="hero-name">
+          <span class="line" data-text="Sakin">Sakin</span>
+          <span class="line accent" data-text="Khair">Khair</span>
+        </h1>
+        <p class="hero-sub reveal-text">
+          Siswa SMK 7 Pontianak — Pengembang Web &amp; Pemrogram
+        </p>
+        <div class="hero-cta reveal-text">
+          <a href="#about" class="btn-primary">Kenalan Yuk →</a>
+          <a href="#projects" class="btn-ghost">Lihat Karya</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-tag reveal">⟨ About Me ⟩</div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 class="section-title">
+              Hai, Aku <span class="accent">Sakin</span>!
+            </h2>
+            <p>
+              Aku adalah siswa aktif di <strong>SMK Negeri 7 Pontianak</strong>,
+              dengan minat besar di dunia pemrograman dan pengembangan web. Aku
+              suka membangun hal-hal yang tidak hanya fungsional, tapi juga
+              indah secara visual.
+            </p>
+            <p>
+              Selain coding, aku juga tertarik dengan desain antarmuka dan
+              bagaimana teknologi bisa memberikan dampak nyata bagi orang-orang
+              di sekitar kita.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num" data-target="6">0</span>
+                <span class="stat-label">Bahasa Pemrograman</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="10">0</span>
+                <span class="stat-label">Project Selesai</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="2">0</span>
+                <span class="stat-label">Tahun Belajar</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <div class="avatar-box">
+              <div class="avatar-frame">
+                <img src="./img/img.jpeg" alt="Foto Sakin" class="avatar-img" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" />
+              </div>
+              <div class="avatar-deco deco-1"></div>
+              <div class="avatar-deco deco-2"></div>
+              <div class="floating-badge badge-1">HTML/CSS</div>
+              <div class="floating-badge badge-2">JavaScript</div>
+              <div class="floating-badge badge-3">Python</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-tag reveal">⟨ Skills ⟩</div>
+        <h2 class="section-title reveal">
+          Keahlian<span class="accent"> Teknisku</span>
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal" data-delay="0">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Struktur web yang semantik dan aksesibel</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-delay="100">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Styling modern, animasi, dan desain responsif</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-delay="200">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Interaktivitas dinamis dan logika frontend</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-delay="300">
+            <div class="skill-icon">🐘</div>
+            <h3>PHP</h3>
+            <p>Backend web, form handling, dan database</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-delay="400">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Scripting, otomasi, dan data processing</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-delay="500">
+            <div class="skill-icon">⚙️</div>
+            <h3>C++</h3>
+            <p>Pemrograman dasar, algoritma, dan struktur data</p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-tag reveal">⟨ Projects ⟩</div>
+        <h2 class="section-title reveal">
+          Karya <span class="accent">Terbaikku</span>
+        </h2>
+        <div class="projects-grid">
+          <div class="project-card reveal" data-delay="0">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <h3>Web Portfolio</h3>
+              <p>
+                Website portfolio personal dengan dark/light mode, animasi
+                scroll, dan desain modern.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+
+          <div class="project-card reveal" data-delay="150">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <h3>Sistem Informasi Sekolah</h3>
+              <p>
+                Aplikasi manajemen data siswa berbasis web menggunakan PHP dan
+                MySQL.
+              </p>
+              <div class="project-tags">
+                <span>PHP</span><span>MySQL</span><span>CSS</span>
+              </div>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+
+          <div class="project-card reveal" data-delay="300">
+            <div class="project-number">03</div>
+            <div class="project-content">
+              <h3>Python Data Analyzer</h3>
+              <p>
+                Script Python untuk menganalisis dan memvisualisasikan data
+                sederhana.
+              </p>
+              <div class="project-tags">
+                <span>Python</span><span>CSV</span>
+              </div>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+
+          <div class="project-card reveal" data-delay="450">
+            <div class="project-number">04</div>
+            <div class="project-content">
+              <h3>Mini Game C++</h3>
+              <p>
+                Game berbasis terminal sederhana menggunakan logika C++ dan
+                algoritma dasar.
+              </p>
+              <div class="project-tags">
+                <span>C++</span><span>Algorithm</span>
+              </div>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-tag reveal">⟨ Contact ⟩</div>
+        <h2 class="section-title reveal">
+          Hubungi <span class="accent">Aku</span>
+        </h2>
+        <p class="contact-sub reveal">
+          Tertarik untuk berkolaborasi atau sekedar ngobrol? Kirim pesan yuk!
+        </p>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <span class="contact-icon">🏫</span>
+              <div>
+                <strong>Sekolah</strong>
+                <p>SMK Negeri 7 Pontianak</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Lokasi</strong>
+                <p>Pontianak, Kalimantan Barat</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💻</span>
+              <div>
+                <strong>GitHub</strong>
+                <p>github.com/sskin_khr</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-group">
+              <input type="text" placeholder="Namamu" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email kamu" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Pesanmu..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Kirim Pesan ✦</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">SK<span class="dot">.</span></div>
+          <p>© 2026 Sakin Khair</p>
+          <p class="footer-credit">SMK Negeri 7 Pontianak</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
